@@ -1,0 +1,14 @@
+.contenedor1 {
+background-color:red ;
+width: 200px ;
+height:200px;
+}
+.contenedor2 {
+background-color:blue ;
+width: 150px ;
+height:150px ;
+position: relative;
+bottom: 80px;
+left: 100px;
+
+}
